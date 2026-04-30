@@ -1,0 +1,12 @@
+# Local private workspace notes
+/LOCAL.md
+
+# Nested repositories managed independently
+/AetherFlow-server/
+/AetherFlow-web/
+
+# IDE and OS files
+/.idea/
+.DS_Store
+Thumbs.db
+
